@@ -28,4 +28,6 @@ GitHub Pages normalmente publica el contenido para cualquier persona con acceso 
 - index.html: página y funcionalidad.
 - alma-nora.webp: retrato original.
 - fondo.webp: fotografía de decoración.
+- rosas.webp: adorno floral de esquina.
+- botas-florales.webp: botas vaqueras decoradas con rosas.
 - .nojekyll: sirve el sitio sin procesamiento de Jekyll.

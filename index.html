@@ -30,12 +30,34 @@ h1{font-size:clamp(3.1rem,10vw,5.3rem);font-weight:400;font-style:italic;letter-
 .portrait:after{content:"✦";position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);background:#681027;color:#ffdcbd;width:44px;height:44px;display:grid;place-items:center;border:1px solid #f4d1b3;outline:3px solid #681027;border-radius:50%;font-size:1.4rem}
 @media(max-width:759px){.hero-grid{display:flex;flex-direction:column;gap:16px;max-width:460px}.portrait{width:clamp(170px,51vw,235px);padding:4px}.portrait:after{width:31px;height:31px;bottom:-10px;font-size:1rem}.hero-grid .invite{padding:23px 15px 21px}.hero-grid .invite .stars{margin:10px 0 3px}.hero-grid .fifty{font-size:clamp(6.8rem,27vw,9.8rem);margin:10px 0 3px}.hero-grid .years{margin:9px 0 12px}.hero-grid h1{font-size:clamp(3rem,10vw,4.2rem)}.hero-grid .hero-copy{margin:12px 0 15px;font-size:1rem}.hero-grid .date-line{padding:11px 0;margin-bottom:15px}.hero-grid .subtle{margin-top:9px}.hero{background-position:center 46%;padding:36px 18px}}
 .music{width:auto;min-width:95px;padding:0 14px;border-radius:28px;font:700 .9rem Arial,sans-serif}
+
+/* Ornamentación botánica original: rosas y botas de estilo western. */
+.hero-grid{gap:48px;max-width:960px}
+.hero-grid .invite{padding-inline:40px}
+.hero-grid .invite:before{clip-path:none;border:2px solid #f2bbcc;background:linear-gradient(90deg,#f6c9d7 0 5.4%,#e7aabf 5.4% 6%,#701d36 6% 94%,#e7aabf 94% 94.6%,#f6c9d7 94.6% 100%);box-shadow:0 0 0 1px #6c1531,0 0 0 4px #e0a2b6,0 19px 55px #35091470}
+.invite-flower{position:absolute;display:block;width:150px;height:auto;pointer-events:none;z-index:1;filter:drop-shadow(0 3px 3px #43101d45)}
+.invite-flower.top{top:-29px;right:-29px;transform:scaleX(-1)}
+.invite-flower.bottom{bottom:-29px;left:-29px;transform:scaleY(-1)}
+.portrait .portrait-photo{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:inherit;border:1px solid #ebc7af}
+.portrait .portrait-flowers,.portrait .portrait-boots{position:absolute;display:block;height:auto;aspect-ratio:auto;object-fit:contain;border:0;border-radius:0;pointer-events:none;z-index:2;filter:drop-shadow(0 4px 5px #43101d52)}
+.portrait .portrait-flowers{width:42%;top:-22px;left:-23px}
+.portrait .portrait-boots{width:57%;right:-43px;bottom:-38px}
+.portrait:after{z-index:3}
+.date-card{position:relative;background:linear-gradient(90deg,#f5d2da 0 4%,#fff5ed 4% 96%,#f5d2da 96% 100%);border:1px solid #a84d67;outline:1px solid #d8a0ad;outline-offset:-8px}
+.date-card .corner{position:absolute;width:115px;pointer-events:none;height:auto}
+.date-card .corner.top{top:-17px;left:-16px}
+.date-card .corner.bottom{bottom:-17px;right:-16px;transform:rotate(180deg)}
+.dress .western{margin:0 auto 18px}
+.dress .western img{width:min(100%,240px);height:auto;display:block;margin:auto;filter:drop-shadow(0 10px 12px #3707194d)}
+.dress .wrap{position:relative}
+@media(max-width:759px){.hero-grid{gap:38px}.hero-grid .invite{padding:30px 29px 27px}.invite-flower{width:99px}.invite-flower.top{right:-14px;top:-16px}.invite-flower.bottom{left:-14px;bottom:-16px}.portrait .portrait-flowers{width:47%;left:-25px;top:-16px}.portrait .portrait-boots{width:64%;right:-41px;bottom:-24px}.hero{padding:42px 20px 43px}.date-card .corner{width:84px}.date-card .corner.top{top:-13px;left:-10px}.date-card .corner.bottom{bottom:-15px;right:-11px}.date-card{padding:32px 18px}.dress .western img{max-width:216px}}
+@media(max-width:370px){.hero-grid .invite{padding-inline:23px}.invite-flower{width:81px}.portrait .portrait-boots{right:-31px}.date-card .corner{width:65px}}
 </style>
 </head>
 <body>
 <audio id="music" src="musica.mp3" autoplay loop preload="auto" playsinline></audio>
 <header class="hero" id="inicio">
-  <div class="hero-grid"><figure class="portrait"><img src="alma-nora.webp" alt="Alma Nora con su sombrero vaquero negro" width="1536" height="2048" fetchpriority="high"></figure><div class="invite">
+  <div class="hero-grid"><figure class="portrait"><img class="portrait-photo" src="alma-nora.webp" alt="Alma Nora con su sombrero vaquero negro" width="1536" height="2048" fetchpriority="high"><img class="portrait-flowers" src="rosas.webp" alt="" aria-hidden="true"><img class="portrait-boots" src="botas-florales.webp" alt="" aria-hidden="true"></figure><div class="invite"><img class="invite-flower top" src="rosas.webp" alt="" aria-hidden="true"><img class="invite-flower bottom" src="rosas.webp" alt="" aria-hidden="true">
     <div class="overline">Estás invitado a celebrar</div>
     <div class="stars" aria-hidden="true">✦ ★ ✦</div>
     <div class="fifty">50</div><div class="years">AÑOS</div>
@@ -54,10 +76,10 @@ h1{font-size:clamp(3.1rem,10vw,5.3rem);font-weight:400;font-style:italic;letter-
     </div><p id="count-end" hidden style="margin-top:20px">¡Llegó el gran día!</p></div>
   </section>
   <section class="section details">
-    <div class="wrap"><div class="divider">✦</div><h2>Nos vemos en la fiesta</h2><div class="date-card"><div class="month">Sábado · Enero · 2027</div><div class="date-number">23</div><div class="month">5:00 PM</div><hr><div class="where">Lugar de la celebración</div><div class="place">10828 Kibbee Ave</div><p>Whittier, CA 90604, Estados Unidos</p><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=10828%20Kibbee%20Ave%2C%20Whittier%2C%20CA%2090604%2C%20USA" target="_blank" rel="noopener noreferrer">Abrir ubicación</a></div></div>
+    <div class="wrap"><div class="divider">✦</div><h2>Nos vemos en la fiesta</h2><div class="date-card"><img class="corner top" src="rosas.webp" alt="" aria-hidden="true"><img class="corner bottom" src="rosas.webp" alt="" aria-hidden="true"><div class="month">Sábado · Enero · 2027</div><div class="date-number">23</div><div class="month">5:00 PM</div><hr><div class="where">Lugar de la celebración</div><div class="place">10828 Kibbee Ave</div><p>Whittier, CA 90604, Estados Unidos</p><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=10828%20Kibbee%20Ave%2C%20Whittier%2C%20CA%2090604%2C%20USA" target="_blank" rel="noopener noreferrer">Abrir ubicación</a></div></div>
   </section>
   <section class="section dress">
-    <div class="wrap"><div class="divider">✦</div><div class="overline">Código de vestimenta</div><div class="western" aria-hidden="true">🤠</div><h2>Estilo vaquero chic</h2><p>¡Saca tus botas, tu sombrero y tu mejor look vaquero! Dale un toque elegante a tu atuendo.</p><div class="note"><div class="swatches" aria-hidden="true"><span></span><span></span></div><strong>Los colores rosa y rojo están reservados para la cumpleañera.</strong></div></div>
+    <div class="wrap"><div class="divider">✦</div><div class="overline">Código de vestimenta</div><div class="western"><img src="botas-florales.webp" alt="Botas vaqueras con rosas rojas y rosadas" loading="lazy"></div><h2>Estilo vaquero chic</h2><p>¡Saca tus botas, tu sombrero y tu mejor look vaquero! Dale un toque elegante a tu atuendo.</p><div class="note"><div class="swatches" aria-hidden="true"><span></span><span></span></div><strong>Los colores rosa y rojo están reservados para la cumpleañera.</strong></div></div>
   </section>
   <section class="section rsvp" id="confirmar">
     <div class="wrap"><div class="divider">✦</div><div class="overline">RSVP</div><h2>¿Nos acompañas?</h2><p>Tu presencia hará aún más especial esta celebración. Confirma tu asistencia por WhatsApp.</p>
