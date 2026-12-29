@@ -30,4 +30,7 @@ GitHub Pages normalmente publica el contenido para cualquier persona con acceso 
 - fondo.webp: fotografía de decoración.
 - rosas.webp: adorno floral de esquina.
 - botas-florales.webp: botas vaqueras decoradas con rosas.
+- caballo.webp: ilustración de caballo en acuarela para el fondo.
+- Allura-Regular.ttf: tipografía manuscrita de Robert Leuschke.
+- Allura-OFL.txt: licencia SIL Open Font License para la tipografía.
 - .nojekyll: sirve el sitio sin procesamiento de Jekyll.
