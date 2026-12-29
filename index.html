@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#82152f">
+<meta name="description" content="Celebra los 50 años de Alma Nora. 23 de enero de 2027, Whittier, California.">
+<title>Alma Nora · 50 años</title>
+<style>
+:root{--wine:#681027;--red:#a61938;--pink:#f5c0ce;--cream:#fff5ed;--ink:#4e1726;--line:#c78390;--gold:#e6b5a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;text-align:center;overflow-x:hidden}button,input,select,a{font:inherit}a{color:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cf5579;outline-offset:4px}
+.hero{min-height:100svh;display:grid;place-items:center;position:relative;padding:32px 18px 40px;background:linear-gradient(180deg,rgba(62,6,22,.2),rgba(51,4,18,.45) 38%,rgba(52,2,19,.72)),url('fondo.webp') center 51% / cover no-repeat}
+.hero:before{content:"";position:absolute;inset:15px;border:1px solid rgba(255,231,211,.57);pointer-events:none}.hero:after{content:"";position:absolute;inset:21px;border:1px solid rgba(255,231,211,.28);pointer-events:none}
+.invite{position:relative;isolation:isolate;width:min(100%,490px);color:#fff7ec;padding:42px 18px 25px;filter:drop-shadow(0 2px 12px #3e001f56)}.invite:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(160deg,#44101caa,#73152ccc 54%,#4b0a22cc);border:1px solid #f7c7b2a6;clip-path:polygon(0 11%,8% 11%,8% 4%,19% 4%,19% 0,81% 0,81% 4%,92% 4%,92% 11%,100% 11%,100% 89%,92% 89%,92% 96%,81% 96%,81% 100%,19% 100%,19% 96%,8% 96%,8% 89%,0 89%)}
+.overline{text-transform:uppercase;font:700 .74rem/1.5 Arial,sans-serif;letter-spacing:.22em}.stars{display:flex;align-items:center;justify-content:center;gap:13px;color:#f3cfb8;font-size:1.15rem;margin:20px 0 3px}.stars:before,.stars:after{content:"";width:70px;height:1px;background:linear-gradient(90deg,transparent,#edc0a2)}.stars:after{transform:rotate(180deg)}
+.fifty{font-size:clamp(8.7rem,29vw,13.5rem);line-height:.78;letter-spacing:-.09em;margin:18px 0 4px;padding-right:.065em;font-weight:900;color:#f5c1ce;text-shadow:1px 1px 0 #7b1838,3px 3px #f4d1b250,6px 6px #4e0c24a8;-webkit-text-stroke:1px #ffdfcf}
+.years{font:700 .86rem Arial,sans-serif;letter-spacing:.45em;margin:13px 0 22px;padding-left:.45em}
+h1{font-size:clamp(3.1rem,10vw,5.3rem);font-weight:400;font-style:italic;letter-spacing:-.065em;margin:0;line-height:1.05} .hero-copy{font-size:1.1rem;line-height:1.5;margin:19px 0 25px}.date-line{font:700 .86rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;border-block:1px solid #edc0a27a;padding:15px 0;margin:0 0 24px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:2px;padding:15px 23px;text-decoration:none;font:700 .82rem/1.3 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:transform .15s,background .15s;min-height:49px}.btn:hover{transform:translateY(-2px)}.primary{color:var(--wine);background:#f8cbd4;border-color:#f8d7df}.dark{color:white;background:var(--wine);border-color:var(--wine)}.outline{color:var(--wine);background:transparent;border-color:var(--wine)}.subtle{display:block;margin:15px 0 0;line-height:1.3;font-size:.84rem;color:#fad9d0}.divider{display:flex;align-items:center;gap:15px;justify-content:center;max-width:230px;margin:0 auto 22px;color:var(--red)}.divider:after,.divider:before{content:"";height:1px;flex:1;background:var(--line)}.section{padding:64px 22px;position:relative}.wrap{max-width:680px;margin:auto}.section h2{font-size:clamp(2.5rem,8vw,4rem);font-weight:400;font-style:italic;letter-spacing:-.05em;line-height:1.03;margin:0 0 18px}.section p{font-size:1.07rem;line-height:1.65;margin:0 auto 22px;max-width:490px}.section .overline{margin-bottom:14px;color:var(--red)}
+.countdown{background:#f8dbe0;border-top:5px double #d39aa3;border-bottom:5px double #d39aa3}.count-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:520px;margin:31px auto 0}.unit{border-block:1px solid #be7586;padding:19px 1px 13px}.unit strong{display:block;color:var(--wine);font-size:clamp(2.3rem,8vw,4.45rem);line-height:1;font-weight:400;font-variant-numeric:tabular-nums}.unit span{display:block;font:700 .65rem/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;margin-top:10px}
+.details{background:var(--cream)}.date-card{max-width:480px;margin:26px auto 0;border:1px solid #c47e8c;padding:30px 20px;outline:1px dashed #c47e8c;outline-offset:-7px}.date-number{font-size:5.9rem;line-height:1;color:var(--wine);margin:8px 0}.date-card .month{font:700 .77rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em}.date-card hr{border:none;border-top:1px solid #dbb7b4;margin:23px auto;max-width:260px}.place{font-size:1.35rem;line-height:1.4;margin:14px 0 5px}.where{font-family:Arial,sans-serif;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:700}.date-card p{font-size:1rem;margin-bottom:22px}
+.dress{color:#fff4e9;background:linear-gradient(140deg,#6e142d,#9e2642);border-block:5px double #ebbbad}.dress .overline{color:#f1c4b3}.dress .divider{color:#f1c4b3}.dress .divider:before,.dress .divider:after{background:#ebbbad78}.dress .western{font-size:3.6rem;line-height:1.2;margin:0 0 18px}.dress .note{background:#fff5e9;color:var(--wine);padding:24px 18px;max-width:460px;margin:30px auto 0;border:1px solid #f0a2b2;outline:1px solid #e3a1aa;outline-offset:-6px}.note strong{display:block;font-size:1.22rem;line-height:1.4}.swatches{display:flex;justify-content:center;gap:9px;margin:0 0 13px}.swatches span{display:block;width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #b97987}.swatches span:first-child{background:#f394b0}.swatches span:last-child{background:#b1092f}
+.rsvp{background:#fbe6e8}.rsvp-form{max-width:440px;margin:27px auto 0;text-align:left}.rsvp-form label{display:block;font:700 .78rem/1.4 Arial,sans-serif;letter-spacing:.05em;margin-bottom:8px}.rsvp-form input,.rsvp-form select{width:100%;border:1px solid #ad7580;border-radius:1px;background:#fffaf6;color:#50152b;padding:14px;margin-bottom:17px;font:1rem Arial,sans-serif;min-height:49px}.rsvp-form .btn{width:100%}.help{font:normal .83rem/1.55 Arial,sans-serif;text-align:center;color:#70414b;margin-top:10px}.phone{font:1rem Arial,sans-serif;display:inline-block;margin:14px 0 0;text-underline-offset:5px}.footer{padding:42px 20px;background:#511027;color:#fbe6e9}.footer .name{font-style:italic;font-size:2.7rem;line-height:1.1}.footer .overline{margin-top:8px;color:#f0b6c4}.music{display:none;position:fixed;z-index:10;bottom:max(15px,env(safe-area-inset-bottom));right:15px;border-radius:50%;height:52px;width:52px;padding:0;background:#681027;color:#fff;border:1px solid #f8cbd4;box-shadow:0 2px 10px #29081177;font-size:1.4rem}
+@media(min-width:760px){.hero{background-position:center 55%;min-height:840px}.invite{padding:44px 28px 32px}.section{padding:82px 24px}}@media(max-width:370px){.hero{padding:28px 13px}.invite{padding-inline:13px}.hero-copy{font-size:1rem}.count-grid{gap:5px}.unit span{letter-spacing:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* La fotografía original de Alma Nora, en un marco western de doble línea. */
+.hero-grid{position:relative;z-index:1;width:min(100%,940px);display:grid;grid-template-columns:minmax(250px,375px) minmax(320px,475px);gap:28px;align-items:center;justify-content:center}
+.hero-grid .invite{width:100%}
+.portrait{position:relative;width:100%;margin:0;justify-self:center;padding:7px;background:#55152d;border:2px solid #f9d4bc;border-radius:47% 47% 5px 5px / 30% 30% 5px 5px;box-shadow:0 0 0 4px #7d253a,0 0 0 5px #e7af9e,0 18px 45px #2a081c80}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:inherit;border:1px solid #ebc7af}
+.portrait:after{content:"✦";position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);background:#681027;color:#ffdcbd;width:44px;height:44px;display:grid;place-items:center;border:1px solid #f4d1b3;outline:3px solid #681027;border-radius:50%;font-size:1.4rem}
+@media(max-width:759px){.hero-grid{display:flex;flex-direction:column;gap:16px;max-width:460px}.portrait{width:clamp(170px,51vw,235px);padding:4px}.portrait:after{width:31px;height:31px;bottom:-10px;font-size:1rem}.hero-grid .invite{padding:23px 15px 21px}.hero-grid .invite .stars{margin:10px 0 3px}.hero-grid .fifty{font-size:clamp(6.8rem,27vw,9.8rem);margin:10px 0 3px}.hero-grid .years{margin:9px 0 12px}.hero-grid h1{font-size:clamp(3rem,10vw,4.2rem)}.hero-grid .hero-copy{margin:12px 0 15px;font-size:1rem}.hero-grid .date-line{padding:11px 0;margin-bottom:15px}.hero-grid .subtle{margin-top:9px}.hero{background-position:center 46%;padding:36px 18px}}
+.music{width:auto;min-width:95px;padding:0 14px;border-radius:28px;font:700 .9rem Arial,sans-serif}
+</style>
+</head>
+<body>
+<audio id="music" src="musica.mp3" autoplay loop preload="auto" playsinline></audio>
+<header class="hero" id="inicio">
+  <div class="hero-grid"><figure class="portrait"><img src="alma-nora.webp" alt="Alma Nora con su sombrero vaquero negro" width="1536" height="2048" fetchpriority="high"></figure><div class="invite">
+    <div class="overline">Estás invitado a celebrar</div>
+    <div class="stars" aria-hidden="true">✦ ★ ✦</div>
+    <div class="fifty">50</div><div class="years">AÑOS</div>
+    <h1>Alma Nora</h1>
+    <p class="hero-copy">Una noche de recuerdos, risas y mucha alegría.<br>¡Vamos a celebrar a lo grande!</p>
+    <div class="date-line">23 de enero de 2027 · 5:00 pm</div>
+    <a class="btn primary" href="#fiesta">Ver invitación</a>
+    <span class="subtle">Western Chic · Estilo vaquero</span>
+  </div></div>
+</header>
+<main id="fiesta">
+  <section class="section countdown">
+    <div class="wrap"><div class="divider">✦</div><div class="overline">El gran día se acerca</div><h2>¡Que comience la cuenta!</h2>
+    <div class="count-grid" role="timer" aria-label="Cuenta regresiva para la fiesta">
+      <div class="unit"><strong id="days">--</strong><span>Días</span></div><div class="unit"><strong id="hours">--</strong><span>Horas</span></div><div class="unit"><strong id="minutes">--</strong><span>Minutos</span></div><div class="unit"><strong id="seconds">--</strong><span>Segundos</span></div>
+    </div><p id="count-end" hidden style="margin-top:20px">¡Llegó el gran día!</p></div>
+  </section>
+  <section class="section details">
+    <div class="wrap"><div class="divider">✦</div><h2>Nos vemos en la fiesta</h2><div class="date-card"><div class="month">Sábado · Enero · 2027</div><div class="date-number">23</div><div class="month">5:00 PM</div><hr><div class="where">Lugar de la celebración</div><div class="place">10828 Kibbee Ave</div><p>Whittier, CA 90604, Estados Unidos</p><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=10828%20Kibbee%20Ave%2C%20Whittier%2C%20CA%2090604%2C%20USA" target="_blank" rel="noopener noreferrer">Abrir ubicación</a></div></div>
+  </section>
+  <section class="section dress">
+    <div class="wrap"><div class="divider">✦</div><div class="overline">Código de vestimenta</div><div class="western" aria-hidden="true">🤠</div><h2>Estilo vaquero chic</h2><p>¡Saca tus botas, tu sombrero y tu mejor look vaquero! Dale un toque elegante a tu atuendo.</p><div class="note"><div class="swatches" aria-hidden="true"><span></span><span></span></div><strong>Los colores rosa y rojo están reservados para la cumpleañera.</strong></div></div>
+  </section>
+  <section class="section rsvp" id="confirmar">
+    <div class="wrap"><div class="divider">✦</div><div class="overline">RSVP</div><h2>¿Nos acompañas?</h2><p>Tu presencia hará aún más especial esta celebración. Confirma tu asistencia por WhatsApp.</p>
+    <form class="rsvp-form" id="rsvp"><label for="guest">Tu nombre</label><input id="guest" required autocomplete="name" placeholder="Nombre completo" maxlength="100"><label for="attendance">¿Podrás asistir?</label><select id="attendance" required><option value="sí">Sí, ahí estaré</option><option value="no">No podré asistir</option></select><button class="btn dark" type="submit">Confirmar por WhatsApp</button><div class="help" id="whatsapp-help" role="status">Se abrirá WhatsApp con tu mensaje listo. Solo tienes que enviarlo.</div></form>
+    <a class="phone" href="https://wa.me/15623209908" target="_blank" rel="noopener noreferrer">+1 (562) 320-9908</a>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="name">Alma Nora</div><div class="overline">50 años de vida · 2027</div></footer>
+<button class="music" id="music-toggle" aria-label="Reproducir música">♪</button>
+<script>
+const target = new Date('2027-01-23T17:00:00-08:00').getTime();
+function update(){let ms=Math.max(0,target-Date.now()), s=Math.floor(ms/1000);let numbers=[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(numbers[i]).padStart(2,'0'));document.getElementById('count-end').hidden=ms>0}
+update();setInterval(update,1000);
+document.getElementById('rsvp').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('guest').value.trim();if(!name){document.getElementById('guest').focus();return}const yes=document.getElementById('attendance').value==='sí';const msg='Hola, soy '+name+'. '+(yes?'Confirmo mi asistencia':'Lamento no poder asistir')+' a la celebración de los 50 años de Alma Nora el 23 de enero de 2027. ¡Gracias por la invitación!';const whatsappUrl='https://wa.me/15623209908?text='+encodeURIComponent(msg);document.getElementById('whatsapp-help').textContent='Revisa y envía tu mensaje en WhatsApp. Si no se abre la aplicación, toca el número indicado.';window.open(whatsappUrl,'_blank','noopener,noreferrer');});
+// Inicio automático inmediato; el navegador decide si admite sonido sin interacción.
+const music=document.getElementById('music');
+const toggle=document.getElementById('music-toggle');
+music.volume=0.55;toggle.style.display='block';
+let manualPaused=false, hasPlayed=false;
+const sync=()=>{toggle.textContent=music.paused?'♪ Música':'Ⅱ Pausar';toggle.setAttribute('aria-label',music.paused?'Reproducir música':'Pausar música');};
+const start=()=>{if(!manualPaused && music.paused){music.play().catch(sync);}};
+music.addEventListener('play',()=>{hasPlayed=true;sync();});
+music.addEventListener('pause',sync);
+music.addEventListener('canplay',start,{once:true});
+window.addEventListener('pageshow',()=>{if(!hasPlayed)start();},{once:true});
+toggle.onclick=()=>{if(music.paused){manualPaused=false;start();}else{manualPaused=true;music.autoplay=false;music.pause();}};
+function firstInteraction(e){
+  if(manualPaused||hasPlayed||e.target.closest?.('#music-toggle'))return;
+  start();
+}
+document.addEventListener('click',firstInteraction);
+document.addEventListener('touchend',firstInteraction,{passive:true});
+document.addEventListener('keydown',firstInteraction);
+sync();start();
+</script>
+</body></html>
